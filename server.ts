@@ -71,7 +71,7 @@ function getGeminiErrorStatusAndMessage(err: unknown): { status: number; message
   if (msg.includes('403') || msg.includes('PERMISSION_DENIED') || msg.includes('API_KEY_INVALID')) {
     return {
       status: 403,
-      message: 'Please check your Gemini API key in the Settings > Secrets panel.',
+      message: 'AI service credentials could not be verified on the server.',
     };
   }
   if (msg.includes('429') || msg.includes('RESOURCE_EXHAUSTED')) {
@@ -446,7 +446,7 @@ async function startServer(): Promise<void> {
   // AI Chatbot Endpoint (Gemini 4 Hydrogen via Interactions API)
   app.post('/api/assistant/chat', async (req, res) => {
     if (!hasValidGeminiKey()) {
-      res.status(503).json({ error: 'Gemini API key is not configured in Settings > Secrets.' });
+      res.status(503).json({ error: 'AI assistant is not configured on the server.' });
       return;
     }
 
@@ -510,7 +510,7 @@ async function startServer(): Promise<void> {
   // Voice Input Transcription Endpoint (Gemini 3.5 Transcribe via audioAi v1beta)
   app.post('/api/assistant/transcribe', async (req, res) => {
     if (!hasValidGeminiKey()) {
-      res.status(503).json({ error: 'Gemini API key is not configured in Settings > Secrets.' });
+      res.status(503).json({ error: 'AI assistant is not configured on the server.' });
       return;
     }
 
@@ -558,7 +558,7 @@ async function startServer(): Promise<void> {
   // Voice Output TTS Endpoint (Gemini 3.8 Flash Lite TTS via audioAi v1beta)
   app.post('/api/assistant/speak', async (req, res) => {
     if (!hasValidGeminiKey()) {
-      res.status(503).json({ error: 'Gemini API key is not configured in Settings > Secrets.' });
+      res.status(503).json({ error: 'AI assistant is not configured on the server.' });
       return;
     }
 

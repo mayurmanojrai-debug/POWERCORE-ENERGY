@@ -46,7 +46,7 @@ export function LegalModal({ documentType, onClose }: LegalModalProps) {
                 <strong className="text-[#171C24] dark:text-white">3. Data Protection &amp; Retention:</strong> Access to submitted customer and dealer records is restricted to authenticated administrative personnel. We do not sell or rent contact records to third-party brokers.
               </p>
               <p>
-                <strong className="text-[#171C24] dark:text-white">4. Contact &amp; Deletion Requests:</strong> To request updates or removal of an enquiry record, email <span className="text-[#171C24] dark:text-white font-medium">enquiries@powercore-energy.example</span> with your submission Reference ID.
+                <strong className="text-[#171C24] dark:text-white">4. Contact &amp; Deletion Requests:</strong> To request updates or removal of an enquiry record, email <span className="text-[#171C24] dark:text-white font-medium">enquiries@powercore-energy.com</span> with your submission Reference ID.
               </p>
             </>
           ) : (

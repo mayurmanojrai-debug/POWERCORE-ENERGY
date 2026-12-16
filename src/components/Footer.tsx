@@ -56,8 +56,8 @@ export function Footer({
               </p>
               <p className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#B51224] shrink-0" />
-                <a href="mailto:enquiries@powercore-energy.example" className="hover:text-white transition-colors">
-                  enquiries@powercore-energy.example
+                <a href="mailto:enquiries@powercore-energy.com" className="hover:text-white transition-colors">
+                  enquiries@powercore-energy.com
                 </a>
               </p>
               <p className="flex items-center gap-2.5 font-mono-tabular">

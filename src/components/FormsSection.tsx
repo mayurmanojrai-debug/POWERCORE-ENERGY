@@ -467,7 +467,7 @@ export function FormsSection({ preselectedProductCategory }: FormsSectionProps) 
                   <Mail className="w-5 h-5 text-[#B51224] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-display text-sm font-bold text-[#171C24] dark:text-white">Email</p>
-                    <p className="text-sm text-[#5B6470] dark:text-[#94A3B8] mt-0.5">enquiries@powercore-energy.example</p>
+                    <p className="text-sm text-[#5B6470] dark:text-[#94A3B8] mt-0.5">enquiries@powercore-energy.com</p>
                   </div>
                 </div>
 
