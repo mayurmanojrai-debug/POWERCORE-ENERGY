@@ -1,0 +1,6 @@
+{
+  "name": "POWERCORE ENERGY",
+  "description": "Powering Every Possibility — Industrial, automotive, inverter, solar, and lithium-ion battery manufacturing and energy storage solutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
